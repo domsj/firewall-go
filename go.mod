@@ -7,7 +7,7 @@ require (
 	github.com/gin-gonic/gin v1.11.0
 	github.com/jackc/pgx/v5 v5.7.6
 	github.com/jtolds/gls v4.20.0+incompatible
-	github.com/labstack/echo/v4 v4.13.4
+	github.com/labstack/echo/v4 v4.8.0
 	github.com/seancfoley/ipaddress-go v1.7.0
 	github.com/stretchr/testify v1.11.1
 	github.com/tetratelabs/wazero v1.9.0

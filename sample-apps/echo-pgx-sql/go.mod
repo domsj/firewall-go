@@ -6,7 +6,7 @@ require (
 	github.com/AikidoSec/firewall-go v0.0.0
 	github.com/DataDog/orchestrion v1.6.1
 	github.com/jackc/pgx/v5 v5.7.6
-	github.com/labstack/echo/v4 v4.13.4
+	github.com/labstack/echo/v4 v4.8.0
 )
 
 require (
